@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What programming languages does the chatbot support?",
+    "answer": "This chatbot is built with Python and uses NLTK for natural language processing."
+  },
+  {
+    "question": "How does the similarity matching work?",
+    "answer": "The chatbot uses TF-IDF vectorization and cosine similarity to find the most relevant FAQ for your question."
+  },
+  {
+    "question": "Can I customize the FAQs?",
+    "answer": "Yes! You can add new FAQs, load them from a JSON file, or modify existing ones programmatically."
+  }
+]
